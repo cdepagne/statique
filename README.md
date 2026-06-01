@@ -1,0 +1,2 @@
+# statique
+site statique
